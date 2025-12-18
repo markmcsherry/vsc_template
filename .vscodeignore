@@ -1,0 +1,12 @@
+# Source / dev stuff
+src/**
+webview-ui/**
+.vscode/**
+.git/**
+
+# Never package node_modules (we bundle extension code)
+**/node_modules/**
+
+# Keep only built outputs
+!dist/extension.js
+!dist/webview-ui/**
